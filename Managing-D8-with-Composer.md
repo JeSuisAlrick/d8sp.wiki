@@ -4,7 +4,8 @@ Source: [Alexis Findiesen](https://agencychief.com/blog/how-install-drupal-8-com
 The composer build includes a Drush file which will make running things easier down the road. With this build, Drupal lives inside of the “web” directory.
 
 ```
-$ composer create-project drupal-composer/drupal-project:8.x-dev drupal-composer-build --stability dev --no-interaction
+$ composer create-project drupal-composer/drupal-project:8.x-dev drupal-composer-build \
+           --stability dev --no-interaction
 ```
 
 ## How to Maintain a Drupal 8 Site Built with Composer
